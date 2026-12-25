@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yo, I'm LuckyWasabi93 🐛
 
-<!--
-**LuckyWasabi93/LuckyWasabi93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Writing more PHP
 
-Here are some ideas to get you started:
+**Daily drivers:** `Perl` · `Python & Django` · `C++ & Python` · `TypeScript & Node.js` · `Kotlin & Android` · `Python & FastAPI`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### On my radar
+
+- automation
+- Linux
+- testing
+
+### Currently
+
+- 🧪 Exploring Python
+- 🔨 Building a data pipeline
+
+### Off-screen
+
+- Loves writing
+- A firm believer in good documentation
